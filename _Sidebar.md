@@ -4,3 +4,21 @@
 * [Local Development](#)
 
 ***
+
+### Admin
+* [Authentication](#)
+* [Roles & Permissions](#)
+* [User Impersonation](#)
+
+***
+
+### Resources
+* [Jira Project](https://moderntribe.atlassian.net/jira/software/c/projects/BISON/boards/578)
+* [Notion](#)
+* [Deploy Checklist](#)
+
+***
+
+```
+© 2025 Modern Tribe Agency
+```
