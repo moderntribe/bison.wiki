@@ -1,4 +1,4 @@
-This documentation provides a guide for integrating Sentry.io into a Laravel application for robust error tracking and performance monitoring. Sentry helps developers monitor and fix crashes in real-time, providing detailed information needed to prioritize, identify, reproduce, and fix issues.
+This documentation provides a guide for integrating Sentry.io into Bison for robust error tracking and performance monitoring. Sentry helps monitor and fix crashes in real-time, providing detailed information needed to prioritize, identify, reproduce, and fix issues.
 
 ## Sentry.io Integration with Laravel
 
