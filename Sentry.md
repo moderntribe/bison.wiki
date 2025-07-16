@@ -8,7 +8,7 @@ Before you begin, ensure you have:
 
   * A Sentry.io account. If you don't have one, sign up at [[sentry.io](https://sentry.io/)](https://sentry.io/).
   * A Sentry project created for your Laravel application. This will provide you with a Data Source Name (DSN).
-  * A Laravel application (Laravel 6.x or newer is recommended).
+  * A Laravel application (Laravel 11.x or newer is recommended).
   * Composer installed on your development environment.
 
 ### 2\. Installation
