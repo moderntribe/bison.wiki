@@ -12,6 +12,11 @@
 
 ***
 
+### Integrations
+* [Sentry](https://github.com/moderntribe/bison/wiki/Sentry)
+
+***
+
 ### Resources
 * [Jira Project](https://moderntribe.atlassian.net/jira/software/c/projects/BISON/boards/578)
 * [Notion](#)
