@@ -14,6 +14,7 @@
 
 ### Integrations
 * [Sentry](https://github.com/moderntribe/bison/wiki/Sentry)
+* [Mailgun](https://github.com/moderntribe/bison/wiki/Mailgun)
 
 ***
 
